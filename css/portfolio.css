@@ -498,7 +498,7 @@ ul {
 
 .hero-role {
   font-family: var(--font-display);
-  font-size: clamp(1.05rem, 1.65vw, 1.22rem);
+  font-size: clamp(1rem, 1.55vw, 1.16rem);
   font-weight: 600;
   color: var(--accent-text);
   margin-bottom: 20px;
